@@ -39,9 +39,8 @@
 ![React Native](https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=61DAFB)
 
 ---
+
 <img width="640" height="400" alt="bokie-glitch-yellow-pixel-transparent" src="https://github.com/user-attachments/assets/fbfe0031-543a-4950-89ee-c819700ddfa1" />
-
-
 
 
 ## Connect with Me
